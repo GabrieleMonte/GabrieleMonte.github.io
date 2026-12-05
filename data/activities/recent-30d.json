@@ -1,27 +1,5 @@
 [
   {
-    "id": 20864309978,
-    "date": "2026-11-04",
-    "start_iso": "2026-11-04T18:38:43Z",
-    "start_utc": "2026-11-05T00:38:43.000Z",
-    "distance_km": 8.078899999999999,
-    "moving_time_s": 1941,
-    "moving_time_min": 32.35,
-    "avg_hr": 156.8,
-    "time_hhmm": "18:38"
-  },
-  {
-    "id": 20869044285,
-    "date": "2026-11-05",
-    "start_iso": "2026-11-05T06:06:27Z",
-    "start_utc": "2026-11-05T12:06:27.000Z",
-    "distance_km": 3.2509,
-    "moving_time_s": 884,
-    "moving_time_min": 14.733333333333333,
-    "avg_hr": 139,
-    "time_hhmm": "06:06"
-  },
-  {
     "id": 20888368113,
     "date": "2026-11-06",
     "start_iso": "2026-11-06T17:16:30Z",
@@ -306,5 +284,71 @@
     "moving_time_min": 22.8,
     "avg_hr": 117.9,
     "time_hhmm": "17:39"
+  },
+  {
+    "id": 21233214707,
+    "date": "2026-11-29",
+    "start_iso": "2026-11-29T22:22:41Z",
+    "start_utc": "2026-11-30T04:22:41.000Z",
+    "distance_km": 3.2509,
+    "moving_time_s": 1078,
+    "moving_time_min": 17.966666666666665,
+    "avg_hr": 137.4,
+    "time_hhmm": "22:22"
+  },
+  {
+    "id": 21233214686,
+    "date": "2026-11-30",
+    "start_iso": "2026-11-30T17:17:44Z",
+    "start_utc": "2026-11-30T23:17:44.000Z",
+    "distance_km": 3.2509,
+    "moving_time_s": 880,
+    "moving_time_min": 14.666666666666666,
+    "avg_hr": 125.8,
+    "time_hhmm": "17:17"
+  },
+  {
+    "id": 21233218009,
+    "date": "2026-12-01",
+    "start_iso": "2026-12-01T17:16:25Z",
+    "start_utc": "2026-12-01T23:16:25.000Z",
+    "distance_km": 3.2619000000000002,
+    "moving_time_s": 1058,
+    "moving_time_min": 17.633333333333333,
+    "avg_hr": 128.2,
+    "time_hhmm": "17:16"
+  },
+  {
+    "id": 21233218008,
+    "date": "2026-12-02",
+    "start_iso": "2026-12-02T18:38:04Z",
+    "start_utc": "2026-12-03T00:38:04.000Z",
+    "distance_km": 3.248,
+    "moving_time_s": 997,
+    "moving_time_min": 16.616666666666667,
+    "avg_hr": 136.3,
+    "time_hhmm": "18:38"
+  },
+  {
+    "id": 21233219675,
+    "date": "2026-12-03",
+    "start_iso": "2026-12-03T22:32:53Z",
+    "start_utc": "2026-12-04T04:32:53.000Z",
+    "distance_km": 3.2509,
+    "moving_time_s": 871,
+    "moving_time_min": 14.516666666666667,
+    "avg_hr": 135.6,
+    "time_hhmm": "22:32"
+  },
+  {
+    "id": 21233267857,
+    "date": "2026-12-04",
+    "start_iso": "2026-12-04T23:36:27Z",
+    "start_utc": "2026-12-05T05:36:27.000Z",
+    "distance_km": 3.2349,
+    "moving_time_s": 955,
+    "moving_time_min": 15.916666666666666,
+    "avg_hr": 125.2,
+    "time_hhmm": "23:36"
   }
 ]

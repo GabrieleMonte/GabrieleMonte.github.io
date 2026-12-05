@@ -339,5 +339,27 @@
     "moving_time_min": 22.8,
     "avg_hr": 117.9,
     "time_hhmm": "17:39"
+  },
+  {
+    "id": 21233214707,
+    "date": "2026-11-29",
+    "start_iso": "2026-11-29T22:22:41Z",
+    "start_utc": "2026-11-30T04:22:41.000Z",
+    "distance_km": 3.2509,
+    "moving_time_s": 1078,
+    "moving_time_min": 17.966666666666665,
+    "avg_hr": 137.4,
+    "time_hhmm": "22:22"
+  },
+  {
+    "id": 21233214686,
+    "date": "2026-11-30",
+    "start_iso": "2026-11-30T17:17:44Z",
+    "start_utc": "2026-11-30T23:17:44.000Z",
+    "distance_km": 3.2509,
+    "moving_time_s": 880,
+    "moving_time_min": 14.666666666666666,
+    "avg_hr": 125.8,
+    "time_hhmm": "17:17"
   }
 ]

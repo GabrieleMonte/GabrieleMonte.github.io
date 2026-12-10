@@ -97,5 +97,16 @@
     "moving_time_min": 51.86666666666667,
     "avg_hr": 122.5,
     "time_hhmm": "09:08"
+  },
+  {
+    "id": 21288637266,
+    "date": "2026-12-09",
+    "start_iso": "2026-12-09T11:44:31Z",
+    "start_utc": "2026-12-09T17:44:31.000Z",
+    "distance_km": 8.0628,
+    "moving_time_s": 1635,
+    "moving_time_min": 27.25,
+    "avg_hr": 152,
+    "time_hhmm": "11:44"
   }
 ]
